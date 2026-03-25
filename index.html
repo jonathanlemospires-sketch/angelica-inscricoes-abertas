@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrições Abertas – Sistema Completo de Nutrição Pet | Angélica Kischener</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window,document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','784823822354444');
+  fbq('track','PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=784823822354444&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: #111;
+      color: #fff;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    :root {
+      --gold: #d4a843;
+      --gold-light: #e8c97a;
+      --lime: #b8f700;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ── CTA BUTTON ── */
+    .btn {
+      display: inline-block;
+      background: var(--lime);
+      color: #111;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 18px 46px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: transform .18s, box-shadow .18s;
+      box-shadow: 0 0 24px rgba(184,247,0,.45);
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 36px rgba(184,247,0,.65);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      background: #111;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://angelicakischener.com/wp-content/uploads/2025/10/Frame-48096129-2.webp');
+      background-size: cover;
+      background-position: right center;
+      background-repeat: no-repeat;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.65) 50%, rgba(0,0,0,.1) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      padding: 60px 6%;
+      max-width: 640px;
+    }
+    .hero-logo {
+      width: 130px;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.9rem, 4.2vw, 3rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.1;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold);
+    }
+    .hero p {
+      font-size: 1rem;
+      color: rgba(255,255,255,.88);
+      line-height: 1.65;
+      margin-bottom: 32px;
+      max-width: 500px;
+    }
+    .hero p strong { color: #fff; }
+
+    /* ── SECTION LABEL ── */
+    .section-label {
+      background: #0d0d0d;
+      padding: 60px 6%;
+      text-align: center;
+    }
+    .section-label h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.5rem, 3.2vw, 2.3rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .section-label h2 span { color: var(--gold); }
+
+    /* ── PRODUCT CARDS ── */
+    .products {
+      background: #0d0d0d;
+      padding: 0 6% 70px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #1a1a1a;
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: 14px;
+      display: flex;
+      overflow: hidden;
+      min-height: 170px;
+    }
+    .card--wide { grid-column: 1 / -1; }
+    .thumb {
+      width: 190px;
+      min-width: 190px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      gap: 8px;
+      text-align: center;
+    }
+    .thumb-icon { font-size: 2.6rem; line-height: 1; }
+    .thumb-label {
+      font-family: 'Oswald', sans-serif;
+      font-size: .72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      color: rgba(255,255,255,.75);
+      line-height: 1.3;
+    }
+    .card-body {
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .card-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(.95rem, 1.8vw, 1.25rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+    .card-title span { color: var(--gold); }
+    .card-price {
+      font-size: .82rem;
+      color: rgba(255,255,255,.5);
+    }
+    .card-note {
+      font-size: .78rem;
+      color: var(--gold-light);
+      margin-top: 5px;
+      line-height: 1.4;
+    }
+
+    /* thumb backgrounds */
+    .t-posgrad    { background: linear-gradient(135deg,#2a1200,#5c2e00); }
+    .t-formacao   { background: linear-gradient(135deg,#1f1400,#4a3500); }
+    .t-acelerador { background: linear-gradient(135deg,#1a1200,#3d2900); }
+    .t-optimal    { background: linear-gradient(135deg,#002e20,#005a3c); }
+    .t-software   { background: linear-gradient(135deg,#010e2e,#031a5c); }
+    .t-curso      { background: #f0f0f0; }
+    .t-banco      { background: linear-gradient(135deg,#060614,#0a1030); }
+    .t-fabrica    { background: linear-gradient(135deg,#111,#252515); }
+    .t-serie      { background: linear-gradient(135deg,#1a0a2e,#3d1a5c); }
+    .t-juridico   { background: linear-gradient(135deg,#0d0d0d,#2a2420); }
+    .t-cliente    { background: linear-gradient(135deg,#001a0a,#003d1a); }
+    .t-roteiro    { background: linear-gradient(135deg,#0e0e1e,#1e1e3a); }
+    .t-whatsapp   { background: linear-gradient(135deg,#003d1a,#007a35); }
+    .t-curso .thumb-label { color: #333; }
+
+    /* ── PRICE SECTION ── */
+    .price-section {
+      background: #0a0a0a;
+      padding: 80px 6%;
+      text-align: center;
+    }
+    .price-total {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,.65);
+      margin-bottom: 10px;
+    }
+    .price-total s { color: #ff2244; font-weight: 700; }
+    .price-por-apenas {
+      font-size: 1rem;
+      color: rgba(255,255,255,.7);
+      margin-bottom: 2px;
+    }
+    .price-12x {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .price-value {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(3.2rem, 9vw, 5.5rem);
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+      margin: 4px 0 6px;
+    }
+    .price-cartao {
+      font-size: .92rem;
+      color: rgba(255,255,255,.55);
+      margin-bottom: 8px;
+    }
+    .price-avista {
+      font-size: .92rem;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 36px;
+    }
+    .price-avista strong { color: rgba(255,255,255,.82); }
+
+    /* ── COMPETITION ── */
+    .competition-wrap {
+      background: #0d0d0d;
+      padding: 70px 6%;
+    }
+    .competition {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .competition-text { flex: 1; }
+    .competition h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .competition p {
+      font-size: .95rem;
+      color: rgba(255,255,255,.7);
+      line-height: 1.7;
+    }
+    .competition-media {
+      flex: 1;
+      background: #1e1e1e;
+      border-radius: 14px;
+      min-height: 260px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .competition-media img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* ── IBGE ── */
+    .ibge-wrap {
+      background: linear-gradient(135deg,#2a1e00,#4a3400,#1a1200);
+      padding: 70px 6%;
+    }
+    .ibge-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .ibge-inner h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 36px;
+    }
+    .ibge-card {
+      background: #fff;
+      color: #111;
+      border-radius: 10px;
+      padding: 26px 36px;
+      max-width: 500px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .ibge-card .source {
+      font-size: .72rem;
+      color: #888;
+      margin-bottom: 6px;
+    }
+    .ibge-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #111;
+      line-height: 1.3;
+    }
+
+    /* ── BIO ── */
+    .bio-wrap {
+      background: linear-gradient(135deg,#1a1200 0%,#2a1e00 40%,#111 100%);
+      padding: 80px 6%;
+    }
+    .bio {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .bio-text { flex: 1; }
+    .bio-text h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 28px;
+    }
+    .bio-text h2 span { color: var(--gold); }
+    .bio-text p {
+      font-size: .95rem;
+      color: rgba(255,255,255,.85);
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+    .bio-photo { flex: 0 0 auto; width: 380px; }
+    .bio-photo img { width: 100%; border-radius: 14px; object-fit: cover; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #080808;
+      padding: 32px 6%;
+      text-align: center;
+      font-size: .78rem;
+      color: rgba(255,255,255,.3);
+      line-height: 1.9;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr; }
+      .card--wide { grid-column: 1; }
+      .thumb { width: 150px; min-width: 150px; }
+      .competition { flex-direction: column; gap: 32px; }
+      .bio { flex-direction: column-reverse; gap: 32px; }
+      .bio-photo { width: 100%; max-width: 400px; margin: 0 auto; }
+    }
+    @media (max-width: 560px) {
+      .hero { padding-bottom: 260px; }
+      .hero-bg { background-position: center bottom; }
+      .thumb { width: 110px; min-width: 110px; padding: 12px; }
+      .thumb-icon { font-size: 2rem; }
+      .card-body { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <img src="https://angelicakischener.com/wp-content/uploads/2020/04/logo-angelica.svg"
+         alt="Angélica Kischener" class="hero-logo">
+    <h1>As inscrições estão <em>abertas</em> para o sistema mais completo de nutrição pet do Brasil</h1>
+    <p>
+      Inscreva-se agora na <strong>Pós-graduação em Nutrição e Formulação de Alimentos para Cães e Gatos</strong>
+      com mais de 82% de DESCONTO e receba todos os bônus por um preço que nós
+      <strong>NUNCA MAIS</strong> vamos repetir.
+    </p>
+    <a href="https://angelicakischener.site.engaged.com.br/p/checkout/b5ovvrqw38" class="btn">
+      Quero garantir meu desconto agora
+    </a>
+  </div>
+</section>
+
+<!-- HEADING -->
+<div class="section-label">
+  <h2>Veja abaixo tudo o que você terá acesso no<br><span>sistema completo da Nutrição Pet</span></h2>
+</div>
+
+<!-- PRODUTOS -->
+<section class="products">
+  <div class="grid">
+
+    <!-- 1 · Pós-graduação -->
+    <div class="card">
+      <div class="thumb t-posgrad">
+        <span class="thumb-icon">🐶</span>
+        <span class="thumb-label">Pós-Graduação<br>certificada MEC</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Pós-Graduação em <span>Nutrição e Formulação de Alimentos para Cães e Gatos</span></div>
+        <div class="card-price">Preço normal: R$10.008</div>
+      </div>
+    </div>
+
+    <!-- 2 · Formação de Formuladores -->
+    <div class="card">
+      <div class="thumb t-formacao">
+        <span class="thumb-icon">📘</span>
+        <span class="thumb-label">Formação de<br>Formuladores</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Formação de <span>Formuladores</span></div>
+        <div class="card-price">Preço normal: R$3.500</div>
+      </div>
+    </div>
+
+    <!-- 3 · Mapa Acelerador de Carreira -->
+    <div class="card">
+      <div class="thumb t-acelerador">
+        <span class="thumb-icon">💻</span>
+        <span class="thumb-label">Mapa<br>Acelerador<br>de Carreira</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">O Mapa <span>"Acelerador de Carreira"</span></div>
+        <div class="card-price">Preço normal: R$1.997</div>
+      </div>
+    </div>
+
+    <!-- 4 · Acesso ao Optimal -->
+    <div class="card">
+      <div class="thumb t-optimal">
+        <span class="thumb-icon">💻</span>
+        <span class="thumb-label">Software<br>Optimal — 1 ano</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Acesso ao <span>Optimal</span> (1 ano)</div>
+        <div class="card-price">Preço normal: R$11.388/ano</div>
+      </div>
+    </div>
+
+    <!-- 5 · Software Super Crac Pet -->
+    <div class="card">
+      <div class="thumb t-software">
+        <span class="thumb-icon">🧮</span>
+        <span class="thumb-label">Software<br>Super Crac Pet</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Software <span>Super Crac Pet</span></div>
+        <div class="card-price">Preço normal: R$682</div>
+        <div class="card-note">★ Exclusivo — ninguém mais vai receber, apenas quem entrar nesse formato</div>
+      </div>
+    </div>
+
+    <!-- 6 · Curso Super Crac Pet -->
+    <div class="card">
+      <div class="thumb t-curso">
+        <span class="thumb-icon" style="filter:invert(1)">📚</span>
+        <span class="thumb-label">Curso<br>Super Crac Pet</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Curso <span>Super Crac Pet</span></div>
+        <div class="card-price">Preço normal: R$697</div>
+      </div>
+    </div>
+
+    <!-- 7 · Banco de Dados -->
+    <div class="card">
+      <div class="thumb t-banco">
+        <span class="thumb-icon">📊</span>
+        <span class="thumb-label">Banco de Dados<br>Super Crac</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Banco de Dados <span>Super Crac</span></div>
+        <div class="card-price">Preço normal: R$297</div>
+      </div>
+    </div>
+
+    <!-- 8 · Experiência Imersiva -->
+    <div class="card">
+      <div class="thumb t-fabrica">
+        <span class="thumb-icon">🏭</span>
+        <span class="thumb-label">Visita à Fábrica<br>em SP<br>(Presencial)</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Experiência Imersiva <span>(Presencial)</span> — Visita à fábrica de ração em SP</div>
+        <div class="card-price">Preço normal: R$997</div>
+      </div>
+    </div>
+
+    <!-- 9 · Série Premium: Segurança Clínica -->
+    <div class="card">
+      <div class="thumb t-serie">
+        <span class="thumb-icon">🎙️</span>
+        <span class="thumb-label">Série Premium<br>Segurança<br>Clínica</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Série Premium: <span>Segurança Clínica</span></div>
+        <div class="card-price">Preço normal: R$497</div>
+      </div>
+    </div>
+
+    <!-- 10 · Kit Jurídico -->
+    <div class="card">
+      <div class="thumb t-juridico">
+        <span class="thumb-icon">⚖️</span>
+        <span class="thumb-label">Kit<br>Jurídico</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Kit <span>Jurídico</span></div>
+        <div class="card-price">Preço normal: R$1.997</div>
+      </div>
+    </div>
+
+    <!-- 11 · Seu 1º Cliente -->
+    <div class="card">
+      <div class="thumb t-cliente">
+        <span class="thumb-icon">🎯</span>
+        <span class="thumb-label">Seu<br>1º Cliente</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Seu <span>1º Cliente</span></div>
+        <div class="card-price">Preço normal: R$497</div>
+      </div>
+    </div>
+
+    <!-- 12 · Roteiro Pronto -->
+    <div class="card">
+      <div class="thumb t-roteiro">
+        <span class="thumb-icon">📋</span>
+        <span class="thumb-label">Roteiro<br>Primeiros<br>Atendimentos</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Roteiro Pronto para os <span>Primeiros Atendimentos</span></div>
+        <div class="card-price">Preço normal: R$997</div>
+      </div>
+    </div>
+
+    <!-- 13 · WhatsApp (full width) -->
+    <div class="card card--wide">
+      <div class="thumb t-whatsapp">
+        <span class="thumb-icon">💬</span>
+        <span class="thumb-label">Acesso ao<br>WhatsApp</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Acesso ao meu <span>WhatsApp</span> para tirar dúvidas</div>
+        <div class="card-price">Valor imensurável</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PREÇO -->
+<section class="price-section">
+  <p class="price-total">Total: <s>R$32.557</s></p>
+  <p class="price-por-apenas">por apenas</p>
+  <p class="price-12x">12x de</p>
+  <span class="price-value">R$599,70</span>
+  <p class="price-cartao">no cartão</p>
+  <p class="price-avista">ou <strong>R$5.997 à vista</strong></p>
+  <a href="https://angelicakischener.site.engaged.com.br/p/checkout/b5ovvrqw38" class="btn">
+    Quero garantir meu desconto agora
+  </a>
+</section>
+
+<!-- CONCORRÊNCIA -->
+<div class="competition-wrap">
+  <div class="competition">
+    <div class="competition-text">
+      <h2>A concorrência não<br>para de aumentar</h2>
+      <p>O Brasil é o país com maior número de faculdades de Medicina Veterinária no mundo (536 no total)</p>
+    </div>
+    <div class="competition-media">
+      <img src="https://angelicakischener.com/wp-content/uploads/2025/10/Frame-48096133-8-1.webp"
+           alt="" onerror="this.style.display='none'">
+    </div>
+  </div>
+</div>
+
+<!-- IBGE -->
+<div class="ibge-wrap">
+  <div class="ibge-inner">
+    <h2>Sabendo disso, você precisa se diferenciar,<br>se não quiser ficar pra trás.</h2>
+    <div class="ibge-card">
+      <p class="source">G1 · Educação</p>
+      <h3>Pós-graduação aumenta salário em<br>até 225%, divulga IBGE</h3>
+    </div>
+  </div>
+</div>
+
+<!-- BIO -->
+<div class="bio-wrap">
+  <div class="bio">
+    <div class="bio-text">
+      <h2>Com quem <span>você vai aprender?</span></h2>
+      <p>Sou Angélica Kischener, Zootecnista há 16 anos e dediquei os últimos 11, trabalhando somente com nutrição de cães e gatos.</p>
+      <p>Sou idealizadora da maior turma de Pós-graduação em Nutrição e Formulação de Alimentos para Cães e Gatos da América Latina, atingindo a marca de mais de 140 alunos logo na 1ª turma. Nos últimos anos, venho dedicando grande parte do meu tempo a compartilhar com outras pessoas o que aprendi na minha jornada, e hoje, tenho mais de 2500 alunos online espalhados pelo Brasil e por mais 10 países.</p>
+      <p>Sou pós-graduada em nutrição de cães e gatos, gestão de qualidade em fábricas de ração, mestre em produção animal com ênfase em nutrição de cães e gatos, professora em vários cursos de pós-graduação renomados no Brasil.</p>
+      <p>Já atuei na indústria pet na área técnica, comercial e atualmente sou profissional liberal e aplico meus conhecimentos em formulação de ração seca e úmida, alimentos naturais comerciais, responsabilidade técnica, assuntos regulatórios, palestras, cursos e docência.</p>
+      <p>Eu e um super time de professores, referências em suas áreas de atuação, queremos te dar boas vindas ao maior sistema de pós-graduação em nutrição de cães e gatos do Brasil.</p>
+      <a href="https://angelicakischener.site.engaged.com.br/p/checkout/b5ovvrqw38" class="btn">
+        Quero garantir minha vaga com desconto
+      </a>
+    </div>
+    <div class="bio-photo">
+      <img src="https://angelicakischener.com/wp-content/uploads/2025/10/Frame-48096132-2.webp"
+           alt="Angélica Kischener"
+           onerror="this.style.minHeight='400px';this.style.background='#2a1e00'">
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Angélica Kischener — Todos os direitos reservados</p>
+  <p>Você não está comprando uma pós. Está entrando no sistema mais completo do Brasil para aprender a formular e viver exclusivamente da Nutrição Pet.</p>
+  <p style="margin-top:8px;">Este site não é afiliado ao Facebook ou Instagram. Facebook é uma marca registrada da Meta Platforms, Inc.</p>
+</footer>
+
+</body>
+</html>
